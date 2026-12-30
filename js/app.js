@@ -385,6 +385,33 @@
     });
   }
 
+  /* ---------- Logo reveal splash ---------- */
+  function initSplash() {
+    const splash = $("#splash");
+    if (!splash) return;
+    const reduced = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    const done = () => { splash.classList.add("is-done"); setTimeout(() => splash.remove(), 550); };
+    if (reduced) { splash.remove(); return; }
+    splash.addEventListener("click", done, { once: true });
+    setTimeout(done, 1550);
+  }
+
+  /* ---------- Bottom nav scrollspy ---------- */
+  function initBottomNav() {
+    const tabs = $$(".bottom-nav__tab[data-spy]");
+    if (!tabs.length || !("IntersectionObserver" in window)) return;
+    const byId = {};
+    tabs.forEach((tab) => { byId[tab.getAttribute("data-spy")] = tab; });
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach((entry) => {
+        if (entry.isIntersecting) {
+          tabs.forEach((tab) => tab.classList.toggle("is-active", tab === byId[entry.target.id]));
+        }
+      });
+    }, { rootMargin: "-38% 0px -55% 0px" });
+    Object.keys(byId).forEach((id) => { const el = document.getElementById(id); if (el) observer.observe(el); });
+  }
+
   /* ---------- Language switching ---------- */
   function applyLanguage() {
     const d = t();
@@ -531,6 +558,8 @@
       btn.addEventListener("click", () => { rateLang = btn.getAttribute("data-rate-lang"); renderRateCard(); }));
     $("#printRateBtn").addEventListener("click", () => printSection("print-rate"));
     $("#printBillBtn").addEventListener("click", () => printSection("print-bill"));
+    initSplash();
+    initBottomNav();
     initNav();
     initForm();
     initModal();

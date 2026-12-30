@@ -15,6 +15,7 @@ const I18N = {
     heroTitleA: "Quality Healthcare,", heroTitleB: "With Transparency.",
     infoSpecialty: "Specialty", infoLocation: "Location", infoHours: "Hours", infoConsultation: "Consultation",
     callShort: "Call",
+    navDoctorsShort: "Doctors", navRatesShort: "Rates", navBook: "Book",
     heroCardTitle: "Transparent Consultation Rates",
     heroCardSub: "See service charges before your visit — in your language.",
     trust1: "Qualified Medical Practitioners",

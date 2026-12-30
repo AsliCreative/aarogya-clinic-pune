@@ -14,6 +14,7 @@ I18N.mr = {
     heroTitleA: "दर्जेदार आरोग्यसेवा,", heroTitleB: "पारदर्शकतेसह.",
     infoSpecialty: "विशेषता", infoLocation: "ठिकाण", infoHours: "वेळा", infoConsultation: "सल्ला शुल्क",
     callShort: "कॉल करा",
+    navDoctorsShort: "डॉक्टर", navRatesShort: "दरपत्रक", navBook: "बुक करा",
     heroCardTitle: "पारदर्शक सल्ला दर",
     heroCardSub: "भेटीपूर्वी सेवा शुल्क पहा — तुमच्या भाषेत.",
     trust1: "पात्र वैद्यकीय व्यावसायिक",

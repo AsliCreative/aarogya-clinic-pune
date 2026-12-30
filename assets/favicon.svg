@@ -1,5 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
-  <rect x="2" y="2" width="60" height="60" rx="16" fill="#142C4C"/>
-  <path d="M32 16v32M16 32h32" stroke="#FFFFFF" stroke-width="9" stroke-linecap="round"/>
-  <circle cx="47" cy="17" r="5" fill="#EF665B"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 96 96" role="img" aria-label="Aarogya Clinic">
+  <rect x="2" y="2" width="92" height="92" rx="26" fill="#142C4C"/>
+  <path d="M29 73 L48 24 L67 73" fill="none" stroke="#FFFFFF" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M32 58 H42 L46.5 49 L51.5 65 L55.5 58 H64" fill="none" stroke="#2FBF8F" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
 </svg>

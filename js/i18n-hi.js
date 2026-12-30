@@ -14,6 +14,7 @@ I18N.hi = {
     heroTitleA: "गुणवत्तापूर्ण स्वास्थ्य सेवा,", heroTitleB: "पारदर्शिता के साथ।",
     infoSpecialty: "विशेषज्ञता", infoLocation: "स्थान", infoHours: "समय", infoConsultation: "परामर्श शुल्क",
     callShort: "कॉल करें",
+    navDoctorsShort: "डॉक्टर", navRatesShort: "रेट", navBook: "बुक करें",
     heroCardTitle: "पारदर्शी परामर्श दरें",
     heroCardSub: "विज़िट से पहले सेवा शुल्क देखें — आपकी भाषा में।",
     trust1: "योग्य चिकित्सा पेशेवर",
