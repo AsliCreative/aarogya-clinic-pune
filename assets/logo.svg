@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Clinic logo">
+  <rect x="2" y="2" width="60" height="60" rx="16" fill="#142C4C"/>
+  <path d="M32 16v32M16 32h32" stroke="#FFFFFF" stroke-width="9" stroke-linecap="round"/>
+  <circle cx="47" cy="17" r="5" fill="#EF665B"/>
+  <path d="M14 50c6-4 12-4 18 0s12 4 18 0" fill="none" stroke="#14966C" stroke-width="4" stroke-linecap="round"/>
+</svg>

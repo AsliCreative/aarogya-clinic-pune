@@ -1,0 +1,635 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <!-- ============================================================
+       PREMIUM MAHARASHTRA CLINIC WEBSITE — AsliCreative
+       IMPORTANT: Edit ALL clinic details in ONE place only:
+       the CLINIC_CONFIG object at the top of script.js.
+       This is a clinic website / digital transparency solution.
+       It is NOT a government website or compliance certification.
+       ============================================================ -->
+  <title>Aarogya Clinic, Baner, Pune — Quality Healthcare, With Transparency</title>
+  <meta name="description" content="Aarogya Clinic, Baner, Pune — trusted general & family medicine care by Dr. Ananya Sharma and Dr. Rohit Patil, transparent consultation rates in English, Marathi and Hindi, and easy WhatsApp appointment booking.">
+  <link rel="canonical" href="https://aarogyaclinic.in/">
+  <meta name="robots" content="index, follow">
+  <meta name="theme-color" content="#142C4C">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Aarogya Clinic, Baner, Pune — Quality Healthcare, With Transparency">
+  <meta property="og:description" content="Trusted medical care, experienced doctors and clear consultation information — all in one place. Multilingual rate card in Marathi, Hindi and English.">
+  <meta property="og:image" content="https://aarogya-clinic-demo.vercel.app/assets/hero-clinic.webp">
+  <meta property="og:locale" content="en_IN">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+  <!-- Fonts: Inter (English) + Noto Sans Devanagari (Hindi / Marathi) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Noto+Sans+Devanagari:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <!-- Schema.org structured data -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "MedicalClinic",
+    "name": "Aarogya Clinic",
+    "description": "General & family medicine clinic in Baner, Pune with transparent consultation rates in English, Marathi and Hindi.",
+    "url": "https://aarogyaclinic.in/",
+    "telephone": "+91-98220-45678",
+    "email": "care@aarogyaclinic.in",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Shop No. 12, Ground Floor, Green Valley Plaza, Baner Road, Baner",
+      "addressLocality": "Pune",
+      "postalCode": "411045",
+      "addressRegion": "Maharashtra",
+      "addressCountry": "IN"
+    },
+    "openingHoursSpecification": {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"],
+      "opens": "10:00",
+      "closes": "21:00"
+    },
+    "medicalSpecialty": ["GeneralPractice", "InternalMedicine"],
+    "availableLanguage": ["Marathi", "Hindi", "English"]
+  }
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main" data-i18n="skipLink">Skip to main content</a>
+
+
+  <!-- ================= HEADER ================= -->
+  <header class="site-header" id="siteHeader">
+    <div class="container header__inner">
+      <a class="brand" href="#home" aria-label="Clinic home">
+        <img class="brand__logo" data-config-src="logo" src="assets/logo.svg" alt="Clinic logo" width="46" height="46">
+        <span class="brand__text">
+          <strong data-config="clinicName">Aarogya Clinic</strong>
+          <small data-config="city">Baner, Pune, Maharashtra</small>
+        </span>
+      </a>
+
+      <nav class="main-nav" id="mainNav" aria-label="Primary">
+        <ul>
+          <li><a href="#home" data-i18n="navHome">Home</a></li>
+          <li><a href="#about" data-i18n="navAbout">About</a></li>
+          <li><a href="#doctors" data-i18n="navDoctors">Our Doctors</a></li>
+          <li><a href="#services" data-i18n="navServices">Services</a></li>
+          <li><a href="#rate-card" data-i18n="navRates">Rate Card</a></li>
+          <li><a href="#patient-rights" data-i18n="navRights">Patient Rights</a></li>
+          <li><a href="#contact" data-i18n="navContact">Contact</a></li>
+        </ul>
+        <div class="main-nav__mobile-cta">
+          <a class="btn btn--primary btn--block" href="#appointment" data-i18n="bookAppointment">Book Appointment</a>
+          <a class="btn btn--outline btn--block" data-config-href="phoneHref" href="tel:+919822045678">
+            <span data-icon="phone"></span><span data-i18n="callClinic">Call Clinic</span>
+          </a>
+        </div>
+      </nav>
+
+      <div class="header__actions">
+        <div class="lang-switch" role="group" aria-label="Language / भाषा">
+          <button type="button" data-lang="mr" aria-pressed="false">मराठी</button>
+          <button type="button" data-lang="hi" aria-pressed="false">हिन्दी</button>
+          <button type="button" data-lang="en" aria-pressed="true">English</button>
+        </div>
+        <a class="btn btn--ghost header__call" data-config-href="phoneHref" href="tel:+919822045678">
+          <span data-icon="phone"></span><span data-i18n="callClinic">Call Clinic</span>
+        </a>
+        <a class="btn btn--primary header__book" href="#appointment" data-i18n="bookAppointment">Book Appointment</a>
+        <button class="hamburger" id="hamburger" type="button" aria-expanded="false" aria-controls="mainNav" aria-label="Open menu">
+          <span data-icon="menu"></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- ================= HERO ================= -->
+    <section class="hero" id="home">
+      <div class="container hero__grid">
+        <div class="hero__copy">
+          <p class="hero__badge">
+            <span class="hero__badge-dot" aria-hidden="true"></span>
+            <span data-i18n="heroBadge">Information in Marathi, Hindi &amp; English</span>
+          </p>
+          <h1><span class="hero__title-a" data-i18n="heroTitleA">Quality Healthcare,</span> <span class="hero__title-b" data-i18n="heroTitleB">With Transparency.</span></h1>
+          <p class="hero__sub" data-i18n="heroSub">Trusted medical care, experienced doctors and clear consultation information — all in one place.</p>
+
+          <div class="hero__ctas">
+            <a class="btn btn--primary btn--lg" href="#appointment">
+              <span data-icon="calendar"></span><span data-i18n="bookAppointment">Book Appointment</span>
+            </a>
+            <a class="btn btn--outline btn--lg" href="#rate-card">
+              <span data-icon="receipt"></span><span data-i18n="viewRates">View Consultation Rates</span>
+            </a>
+          </div>
+
+          <div class="hero-info">
+            <div class="hero-info__cell">
+              <p class="hero-info__label"><span data-icon="stethoscope"></span><span data-i18n="infoSpecialty">Specialty</span></p>
+              <p class="hero-info__value" data-config="specialty">General &amp; Family Medicine</p>
+            </div>
+            <div class="hero-info__cell">
+              <p class="hero-info__label"><span data-icon="map-pin"></span><span data-i18n="infoLocation">Location</span></p>
+              <p class="hero-info__value" data-config="cityShort">Baner, Pune</p>
+            </div>
+            <div class="hero-info__cell">
+              <p class="hero-info__label"><span data-icon="clock"></span><span data-i18n="infoHours">Hours</span></p>
+              <p class="hero-info__value" data-config="openingHoursShort">Mon–Sat · 10 AM–2 PM, 5–9 PM</p>
+            </div>
+            <div class="hero-info__cell">
+              <p class="hero-info__label"><span data-icon="wallet"></span><span data-i18n="infoConsultation">Consultation</span></p>
+              <p class="hero-info__value" data-config="consultationPrice">₹500</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero__media">
+          <img src="https://aarogya-clinic-demo.vercel.app/assets/hero-clinic.webp" alt="Doctor discussing a patient's reports during a consultation at the clinic" width="1400" height="933" fetchpriority="high">
+          <div class="hero__card">
+            <span class="hero__card-icon" data-icon="shield-check"></span>
+            <div>
+              <strong data-i18n="heroCardTitle">Transparent Consultation Rates</strong>
+              <small data-i18n="heroCardSub">See service charges before your visit — in your language.</small>
+            </div>
+            <a href="#rate-card" aria-label="View rate card"><span data-icon="arrow-right"></span></a>
+          </div>
+        </div>
+      </div>
+
+      <div class="container">
+        <ul class="trust-strip">
+          <li><span data-icon="user-check"></span><span data-i18n="trust1">Qualified Medical Practitioners</span></li>
+          <li><span data-icon="receipt"></span><span data-i18n="trust2">Transparent Service Information</span></li>
+          <li><span data-icon="hand-heart"></span><span data-i18n="trust3">Patient-Focused Care</span></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ================= ABOUT ================= -->
+    <section class="section" id="about">
+      <div class="container">
+        <div class="about__grid">
+          <div class="about__media">
+            <img class="about__main-img" src="https://aarogya-clinic-demo.vercel.app/assets/clinic-interior.webp" alt="Clean, modern consultation and treatment room inside the clinic" width="1200" height="802" loading="lazy">
+            <img class="about__sub-img" src="https://aarogya-clinic-demo.vercel.app/assets/gallery-reception.webp" alt="Clinic reception and waiting area" width="1000" height="681" loading="lazy">
+          </div>
+          <div class="about__copy">
+            <p class="section-eyebrow" data-i18n="aboutEyebrow">About the Clinic</p>
+            <h2 data-i18n="aboutTitle">Care that puts patients first, information that stays clear.</h2>
+            <p data-i18n="aboutP1">Aarogya Clinic has been caring for families in Baner, Aundh and Balewadi since 2014. Located on Baner Road, the clinic brings together experienced physicians, basic diagnostics and clear, upfront pricing — so every visit is calm, unhurried and easy to understand.</p>
+            <p data-i18n="aboutP2">Our philosophy is simple: listen carefully, explain clearly, and keep every charge visible before treatment begins. From the first consultation to the final bill, patients should always know what care they are receiving and what it costs.</p>
+
+            <h3 class="about__subhead" data-i18n="aboutSpecialtiesTitle">Specialties &amp; Facilities</h3>
+            <ul class="feature-list" id="facilityList"><!-- rendered from CLINIC_CONFIG --></ul>
+
+            <a class="btn btn--outline" href="#doctors">
+              <span data-i18n="meetDoctors">Meet Our Doctors</span><span data-icon="arrow-right"></span>
+            </a>
+          </div>
+        </div>
+
+        <div class="gallery" id="gallery"><!-- rendered from CLINIC_CONFIG --></div>
+      </div>
+    </section>
+
+    <!-- ================= DOCTORS ================= -->
+    <section class="section section--soft" id="doctors">
+      <div class="container">
+        <div class="section-head">
+          <p class="section-eyebrow" data-i18n="doctorsEyebrow">Our Doctors</p>
+          <h2 data-i18n="doctorsTitle">Meet the doctors who will care for you</h2>
+          <p data-i18n="doctorsSub">Verified names, qualifications and medical council registration details — shown openly, so you can check before you visit.</p>
+        </div>
+        <div class="doctor-grid" id="doctorGrid"><!-- rendered from CLINIC_CONFIG --></div>
+        <p class="section-note"><span data-icon="info"></span><span data-i18n="doctorsNote">Registration numbers are displayed openly and can be verified on the Maharashtra Medical Council register.</span></p>
+      </div>
+    </section>
+
+    <!-- ================= SERVICES ================= -->
+    <section class="section" id="services">
+      <div class="container">
+        <div class="section-head">
+          <p class="section-eyebrow" data-i18n="servicesEyebrow">Services &amp; Treatments</p>
+          <h2 data-i18n="servicesTitle">Services designed around your health</h2>
+          <p data-i18n="servicesSub">From everyday illness to long-term condition management, every service below is available at Aarogya Clinic, Baner — with charges shown upfront.</p>
+        </div>
+        <div class="service-grid" id="serviceGrid"><!-- rendered from CLINIC_CONFIG --></div>
+      </div>
+    </section>
+
+    <!-- ================= RATE CARD ================= -->
+    <section class="section section--rate" id="rate-card">
+      <div class="container">
+        <div class="section-head">
+          <p class="section-eyebrow" data-i18n="rateEyebrow">Transparent Pricing</p>
+          <h2 data-i18n="rateTitle">Consultation &amp; Service Rate Card</h2>
+          <p data-i18n="rateSub">Clear charges for principal services, in Marathi, Hindi and English. Prices stay the same in every language.</p>
+        </div>
+
+        <div class="rate-card print-area" id="rateCardPrint">
+          <div class="rate-card__head">
+            <div class="rate-card__brand">
+              <img data-config-src="logo" src="assets/logo.svg" alt="" width="44" height="44">
+              <div>
+                <strong data-config="clinicName">Aarogya Clinic</strong>
+                <small><span data-config="city">Baner, Pune, Maharashtra</span> · <span data-config="phoneDisplay">+91 98220 45678</span></small>
+              </div>
+            </div>
+            <div class="rate-card__meta">
+              <span class="rate-card__updated"><span data-i18n="lastUpdated">Last updated</span>: <strong data-config="lastRateUpdate">15 December 2026</strong></span>
+              <button class="btn btn--outline btn--sm no-print" type="button" id="printRateBtn">
+                <span data-icon="printer"></span><span data-i18n="printRate">Print / Download Rate Card</span>
+              </button>
+            </div>
+          </div>
+
+          <div class="rate-tabs no-print" role="tablist" aria-label="Rate card language">
+            <button type="button" role="tab" data-rate-lang="mr" aria-selected="false">मराठी</button>
+            <button type="button" role="tab" data-rate-lang="hi" aria-selected="false">हिन्दी</button>
+            <button type="button" role="tab" data-rate-lang="en" aria-selected="true">English</button>
+          </div>
+
+          <div id="rateCardBody"><!-- rendered from CLINIC_CONFIG --></div>
+
+          <div class="rate-card__foot">
+            <p data-i18n="rateNote">Rates displayed here are supplied by the clinic. For treatment requiring additional procedures or facilities, a written estimate and applicable consent should be provided where required.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= ITEMISED BILL ================= -->
+    <section class="section" id="bill">
+      <div class="container bill__grid">
+        <div class="bill__copy">
+          <p class="section-eyebrow" data-i18n="billEyebrow">Itemised Billing</p>
+          <h2 data-i18n="billTitle">Understanding Your Itemised Bill</h2>
+          <p data-i18n="billSub">Every service on your bill is listed separately — what was done, how many times, and what each item costs. Here is an itemised bill from Aarogya Clinic, exactly as issued at our reception.</p>
+          <ul class="feature-list">
+            <li><span data-icon="check"></span><span data-i18n="billPoint1">Each service listed with quantity and unit price</span></li>
+            <li><span data-icon="check"></span><span data-i18n="billPoint2">Subtotal and final total shown clearly</span></li>
+            <li><span data-icon="check"></span><span data-i18n="billPoint3">Ask the clinic if any line item is unclear</span></li>
+          </ul>
+          <button class="btn btn--outline" type="button" id="printBillBtn">
+            <span data-icon="printer"></span><span data-i18n="printBill">Print Bill</span>
+          </button>
+          <p class="section-note"><span data-icon="info"></span><span data-i18n="billDisclaimer">Your itemised bill is issued at reception after every visit. If any charge is unclear, please ask our team before payment — we are happy to explain every line.</span></p>
+        </div>
+
+        <div class="invoice print-area" id="billPrint">
+          <div class="invoice__head">
+            <div>
+              <strong data-config="clinicName">Aarogya Clinic</strong>
+              <small data-config="address">Shop No. 12, Ground Floor, Green Valley Plaza, Baner Road, Baner, Pune – 411045, Maharashtra</small>
+            </div>
+            <span class="invoice__badge" data-i18n="billBadge">ITEMISED BILL</span>
+          </div>
+          <dl class="invoice__meta">
+            <div><dt data-i18n="invoiceNo">Invoice No.</dt><dd data-config="invoiceNumber">AC/2026/1847</dd></div>
+            <div><dt data-i18n="invoiceDate">Date</dt><dd data-config="invoiceDate">20 December 2026</dd></div>
+            <div><dt data-i18n="patientName">Patient Name</dt><dd data-config="patientName">Sneha Kulkarni</dd></div>
+          </dl>
+          <div class="table-wrap">
+            <table class="invoice__table">
+              <thead>
+                <tr>
+                  <th scope="col" data-i18n="colService">Service / Procedure</th>
+                  <th scope="col" data-i18n="colQty">Qty</th>
+                  <th scope="col" data-i18n="colUnit">Unit Price</th>
+                  <th scope="col" data-i18n="colTotal">Total Amount</th>
+                </tr>
+              </thead>
+              <tbody id="invoiceBody"><!-- rendered from CLINIC_CONFIG --></tbody>
+              <tfoot id="invoiceFoot"><!-- rendered from CLINIC_CONFIG --></tfoot>
+            </table>
+          </div>
+          <p class="invoice__foot" data-i18n="invoiceFoot">Thank you for visiting Aarogya Clinic. For billing questions, call +91 98220 45678.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= TRANSPARENCY ================= -->
+    <section class="section section--soft" id="transparency">
+      <div class="container">
+        <div class="section-head">
+          <p class="section-eyebrow" data-i18n="transparencyEyebrow">Patient Information</p>
+          <h2 data-i18n="transparencyTitle">Clear Information. Better Patient Experience.</h2>
+          <p data-i18n="transparencySub">When services, charges and doctor information are easy to find, patients can make calm, informed decisions about their care.</p>
+        </div>
+        <div class="info-grid" id="transparencyGrid"><!-- rendered from i18n --></div>
+      </div>
+    </section>
+
+    <!-- ================= PATIENT RIGHTS ================= -->
+    <section class="section" id="patient-rights">
+      <div class="container">
+        <div class="section-head">
+          <p class="section-eyebrow" data-i18n="rightsEyebrow">Patient Rights</p>
+          <h2 data-i18n="rightsTitle">Your Rights as a Patient</h2>
+          <p data-i18n="rightsSub">An accessible summary of the rights every patient should know before, during and after treatment.</p>
+        </div>
+        <div class="rights-grid" id="rightsGrid"><!-- rendered from i18n --></div>
+        <div class="rights__cta">
+          <button class="btn btn--primary" type="button" id="patientInfoBtn">
+            <span data-icon="file-text"></span><span data-i18n="viewPatientInfo">View Patient Information</span>
+          </button>
+          <p class="section-note"><span data-icon="info"></span><span data-i18n="rightsDisclaimer">This is an accessible information summary, not a substitute for the complete prescribed legal Patient Rights Charter.</span></p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= APPOINTMENT ================= -->
+    <section class="section section--soft" id="appointment">
+      <div class="container appointment__grid">
+        <div class="appointment__copy">
+          <p class="section-eyebrow" data-i18n="apptEyebrow">Appointment Enquiry</p>
+          <h2 data-i18n="apptTitle">Book your visit in under a minute</h2>
+          <p data-i18n="apptSub">Fill in the basic details and send your request on WhatsApp. The clinic will reply to confirm your appointment time.</p>
+          <ul class="feature-list">
+            <li><span data-icon="check"></span><span data-i18n="apptPoint1">No account or app download needed</span></li>
+            <li><span data-icon="check"></span><span data-i18n="apptPoint2">Choose your preferred doctor, date and time</span></li>
+            <li><span data-icon="check"></span><span data-i18n="apptPoint3">Walk-in patients are also welcome during clinic hours</span></li>
+          </ul>
+          <div class="appointment__hours card">
+            <span data-icon="clock"></span>
+            <div>
+              <strong data-i18n="clinicHours">Clinic Hours</strong>
+              <small><span data-config="openingHours">Mon–Sat, 10:00 AM – 2:00 PM &amp; 5:00 PM – 9:00 PM</span><br>
+              <span data-i18n="weeklyClosed">Weekly closing day</span>: <span data-config="weeklyClosingDay">Sunday</span></small>
+            </div>
+          </div>
+        </div>
+
+        <form class="appointment__form card" id="appointmentForm" novalidate>
+          <h3 data-i18n="apptFormTitle">Request an Appointment</h3>
+
+          <div class="field">
+            <label for="fName"><span data-i18n="fieldName">Patient Name</span> <span aria-hidden="true">*</span></label>
+            <input id="fName" name="name" type="text" autocomplete="name" required aria-describedby="errName">
+            <p class="field__error" id="errName" role="alert" hidden></p>
+          </div>
+
+          <div class="field">
+            <label for="fPhone"><span data-i18n="fieldPhone">Phone Number</span> <span aria-hidden="true">*</span></label>
+            <input id="fPhone" name="phone" type="tel" inputmode="tel" autocomplete="tel" required aria-describedby="errPhone">
+            <p class="field__error" id="errPhone" role="alert" hidden></p>
+          </div>
+
+          <div class="field-row">
+            <div class="field">
+              <label for="fDate"><span data-i18n="fieldDate">Preferred Date</span> <span aria-hidden="true">*</span></label>
+              <input id="fDate" name="date" type="date" required aria-describedby="errDate">
+              <p class="field__error" id="errDate" role="alert" hidden></p>
+            </div>
+            <div class="field">
+              <label for="fTime"><span data-i18n="fieldTime">Preferred Time</span> <span aria-hidden="true">*</span></label>
+              <select id="fTime" name="time" required aria-describedby="errTime"><!-- options rendered from CLINIC_CONFIG --></select>
+              <p class="field__error" id="errTime" role="alert" hidden></p>
+            </div>
+          </div>
+
+          <div class="field-row">
+            <div class="field">
+              <label for="fDoctor"><span data-i18n="fieldDoctor">Select Doctor</span> <span aria-hidden="true">*</span></label>
+              <select id="fDoctor" name="doctor" required aria-describedby="errDoctor"><!-- options rendered from CLINIC_CONFIG --></select>
+              <p class="field__error" id="errDoctor" role="alert" hidden></p>
+            </div>
+            <div class="field">
+              <label for="fType"><span data-i18n="fieldType">Appointment Type</span> <span aria-hidden="true">*</span></label>
+              <select id="fType" name="type" required aria-describedby="errType"><!-- options rendered from CLINIC_CONFIG --></select>
+              <p class="field__error" id="errType" role="alert" hidden></p>
+            </div>
+          </div>
+
+          <button class="btn btn--whatsapp btn--block btn--lg" type="submit">
+            <span data-icon="whatsapp"></span><span data-i18n="sendWhatsapp">Send Appointment Request on WhatsApp</span>
+          </button>
+          <p class="form-note"><span data-icon="info"></span><span data-i18n="apptNotConfirmed">Your appointment is confirmed only after the clinic replies and confirms it. Please do not share medical reports, diagnoses or sensitive health details in this form.</span></p>
+          <p class="form-note"><span data-icon="lock"></span><span data-i18n="apptPrivacy">Privacy: your details are used only to respond to this enquiry and are sent directly to the clinic on WhatsApp. Nothing is stored on this website.</span></p>
+        </form>
+      </div>
+    </section>
+
+    <!-- ================= CONTACT ================= -->
+    <section class="section" id="contact">
+      <div class="container">
+        <div class="section-head">
+          <p class="section-eyebrow" data-i18n="contactEyebrow">Contact &amp; Location</p>
+          <h2 data-i18n="contactTitle">Visit us or reach out</h2>
+          <p data-i18n="contactSub">We are on Baner Road, Baner — easy to reach from Aundh, Balewadi and Hinjewadi. Call or WhatsApp us to book your visit.</p>
+        </div>
+
+        <div class="contact__grid">
+          <div class="contact__cards">
+            <article class="card contact-card">
+              <span class="contact-card__icon" data-icon="map-pin"></span>
+              <div>
+                <h3 data-i18n="contactAddress">Clinic Address</h3>
+                <p data-config="address">Shop No. 12, Ground Floor, Green Valley Plaza, Baner Road, Baner, Pune – 411045, Maharashtra</p>
+                <a class="text-link" data-config-href="mapUrl" href="https://www.google.com/maps/search/?api=1&amp;query=Aarogya+Clinic+Baner+Road+Baner+Pune+411045" target="_blank" rel="noopener noreferrer">
+                  <span data-icon="navigation"></span><span data-i18n="getDirections">Get Directions on Google Maps</span>
+                </a>
+              </div>
+            </article>
+
+            <article class="card contact-card">
+              <span class="contact-card__icon" data-icon="phone"></span>
+              <div>
+                <h3 data-i18n="contactPhone">Phone &amp; WhatsApp</h3>
+                <p>
+                  <a data-config-href="phoneHref" href="tel:+919822045678"><span data-config="phoneDisplay">+91 98220 45678</span></a><br>
+                  <a data-config-href="whatsappHref" href="https://wa.me/919822045678" target="_blank" rel="noopener noreferrer">WhatsApp: <span data-config="phoneDisplay">+91 98220 45678</span></a>
+                </p>
+              </div>
+            </article>
+
+            <article class="card contact-card">
+              <span class="contact-card__icon" data-icon="mail"></span>
+              <div>
+                <h3 data-i18n="contactEmail">Email</h3>
+                <p><a data-config-href="emailHref" href="mailto:care@aarogyaclinic.in"><span data-config="email">care@aarogyaclinic.in</span></a></p>
+              </div>
+            </article>
+
+            <article class="card contact-card">
+              <span class="contact-card__icon" data-icon="clock"></span>
+              <div>
+                <h3 data-i18n="clinicHours">Clinic Hours</h3>
+                <p>
+                  <span data-config="openingHours">Mon–Sat, 10:00 AM – 2:00 PM &amp; 5:00 PM – 9:00 PM</span><br>
+                  <span data-i18n="weeklyClosed">Weekly closing day</span>: <span data-config="weeklyClosingDay">Sunday</span><br>
+                  <span data-i18n="contactApptInfo">Appointments preferred; walk-ins welcome during clinic hours.</span>
+                </p>
+              </div>
+            </article>
+          </div>
+
+          <div class="contact__map card">
+            <img src="https://aarogya-clinic-demo.vercel.app/assets/gallery-consultation.webp" alt="Doctor speaking with a patient inside the clinic" width="1000" height="651" loading="lazy">
+            <div class="contact__map-body">
+              <h3 data-config="clinicName">Aarogya Clinic</h3>
+              <p data-config="address">Shop No. 12, Ground Floor, Green Valley Plaza, Baner Road, Baner, Pune – 411045, Maharashtra</p>
+              <a class="btn btn--primary" data-config-href="mapUrl" href="https://www.google.com/maps/search/?api=1&amp;query=Aarogya+Clinic+Baner+Road+Baner+Pune+411045" target="_blank" rel="noopener noreferrer">
+                <span data-icon="navigation"></span><span data-i18n="openInMaps">Open in Google Maps</span>
+              </a>
+              <small data-i18n="mapNote">Green Valley Plaza, Baner Road — two-wheeler and car parking available outside the clinic.</small>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= FAQ ================= -->
+    <section class="section section--soft" id="faq">
+      <div class="container container--narrow">
+        <div class="section-head">
+          <p class="section-eyebrow" data-i18n="faqEyebrow">FAQs</p>
+          <h2 data-i18n="faqTitle">Frequently Asked Questions</h2>
+        </div>
+        <div class="faq-list" id="faqList"><!-- rendered from i18n --></div>
+      </div>
+    </section>
+
+    <!-- ================= ASLICREATIVE PROMO (immediately before footer) ================= -->
+    <section class="promo" aria-labelledby="promoTitle">
+      <div class="container">
+        <div class="promo__card">
+          <div class="promo__copy">
+            <p class="promo__eyebrow"><span data-icon="sparkles"></span> AsliCreative · Website Design for Healthcare</p>
+            <h2 id="promoTitle">Your Clinic Deserves a Website Like This.</h2>
+            <p class="promo__sub">Make your clinic easier to discover. Present your doctors, services, consultation rates and appointment information in one professional digital experience.</p>
+            <p class="promo__secondary">Want a professional clinic website like this for your own practice?</p>
+            <div class="promo__ctas">
+              <a class="btn btn--primary btn--lg" href="https://aslicreative.in" target="_blank" rel="noopener noreferrer">
+                Get Your Clinic Website <span data-icon="arrow-right"></span>
+              </a>
+              <a class="promo__link" href="https://aslicreative.in" target="_blank" rel="noopener noreferrer">Talk to AsliCreative →</a>
+            </div>
+            <p class="promo__trust"><span data-icon="badge-check"></span> Designed for modern healthcare businesses.</p>
+          </div>
+
+          <div class="promo__visual" aria-hidden="true">
+            <div class="phone-mock">
+              <div class="phone-mock__notch"></div>
+              <div class="phone-mock__screen">
+                <div class="phone-mock__bar">
+                  <span class="phone-mock__logo"></span>
+                  <span class="phone-mock__lines"><i></i><i class="short"></i></span>
+                  <span class="phone-mock__pill">English</span>
+                </div>
+                <div class="phone-mock__hero">
+                  <strong>Quality Healthcare,<br>With Transparency.</strong>
+                  <span class="phone-mock__btn">Book Appointment</span>
+                </div>
+                <div class="phone-mock__rate">
+                  <span>General Consultation</span><strong>₹500</strong>
+                </div>
+                <div class="phone-mock__rate">
+                  <span>Follow-up Visit</span><strong>₹300</strong>
+                </div>
+                <div class="phone-mock__rate">
+                  <span>Home Visit</span><strong>₹1,000</strong>
+                </div>
+                <div class="phone-mock__langs"><span>मराठी</span><span>हिन्दी</span><span>English</span></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ================= FOOTER ================= -->
+  <footer class="site-footer">
+    <div class="container footer__grid">
+      <div class="footer__col footer__brand">
+        <a class="brand brand--light" href="#home">
+          <img class="brand__logo" data-config-src="logo" src="assets/logo.svg" alt="" width="44" height="44">
+          <span class="brand__text">
+            <strong data-config="clinicName">Aarogya Clinic</strong>
+            <small data-config="city">Baner, Pune, Maharashtra</small>
+          </span>
+        </a>
+        <p data-i18n="footerAbout">Trusted medical care with transparent service and consultation information, in Marathi, Hindi and English.</p>
+        <p class="footer__contact">
+          <span data-config="address">Shop No. 12, Ground Floor, Green Valley Plaza, Baner Road, Baner, Pune – 411045, Maharashtra</span><br>
+          <a data-config-href="phoneHref" href="tel:+919822045678"><span data-config="phoneDisplay">+91 98220 45678</span></a> ·
+          <a data-config-href="emailHref" href="mailto:care@aarogyaclinic.in"><span data-config="email">care@aarogyaclinic.in</span></a>
+        </p>
+        <div class="footer__social" id="socialLinks"><!-- rendered from CLINIC_CONFIG --></div>
+      </div>
+
+      <nav class="footer__col" aria-label="Quick links">
+        <h3 data-i18n="footerQuickLinks">Quick Links</h3>
+        <ul>
+          <li><a href="#home" data-i18n="navHome">Home</a></li>
+          <li><a href="#about" data-i18n="navAbout">About</a></li>
+          <li><a href="#doctors" data-i18n="navDoctors">Our Doctors</a></li>
+          <li><a href="#services" data-i18n="navServices">Services</a></li>
+          <li><a href="#rate-card" data-i18n="navRates">Rate Card</a></li>
+          <li><a href="#patient-rights" data-i18n="navRights">Patient Rights</a></li>
+          <li><a href="#contact" data-i18n="navContact">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="footer__col">
+        <h3 data-i18n="footerInfo">Information</h3>
+        <ul>
+          <li><button type="button" class="footer__link-btn" data-modal="privacy" data-i18n="privacyPolicy">Privacy Policy</button></li>
+          <li><button type="button" class="footer__link-btn" data-modal="terms" data-i18n="termsConditions">Terms &amp; Conditions</button></li>
+          <li><button type="button" class="footer__link-btn" data-modal="appointmentInfo" data-i18n="appointmentInfo">Appointment Information</button></li>
+          <li><button type="button" class="footer__link-btn" data-modal="patientInfo" data-i18n="patientInfo">Patient Information</button></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="container footer__bottom">
+      <p>© <span id="currentYear">2026</span> <span data-config="clinicName">Aarogya Clinic</span>. <span data-i18n="allRightsReserved">All rights reserved.</span></p>
+      <p class="footer__credit">Website designed &amp; developed by <a href="https://aslicreative.in" target="_blank" rel="noopener noreferrer">AsliCreative</a>.</p>
+    </div>
+  </footer>
+
+  <!-- Sticky mobile action bar -->
+  <div class="mobile-bar">
+    <a class="btn btn--outline mobile-bar__call" data-config-href="phoneHref" href="tel:+919822045678">
+      <span data-icon="phone"></span><span data-i18n="callShort">Call</span>
+    </a>
+    <a class="btn btn--primary mobile-bar__book" href="#appointment">
+      <span data-icon="calendar"></span><span data-i18n="bookAppointment">Book Appointment</span>
+    </a>
+  </div>
+
+  <!-- Floating WhatsApp -->
+  <a class="whatsapp-float" id="whatsappFloat" href="https://wa.me/919822045678" target="_blank" rel="noopener noreferrer" aria-label="Chat on WhatsApp">
+    <span class="whatsapp-float__tooltip" data-i18n="whatsappTooltip">Need an appointment?</span>
+    <span data-icon="whatsapp"></span>
+  </a>
+
+  <!-- Back to top -->
+  <button class="back-to-top" id="backToTop" type="button" aria-label="Back to top">
+    <span data-icon="arrow-up"></span>
+  </button>
+
+  <!-- Info modal (Privacy / Terms / Appointment / Patient information) -->
+  <div class="modal" id="infoModal" hidden>
+    <div class="modal__backdrop" data-modal-close></div>
+    <div class="modal__dialog" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <div class="modal__head">
+        <h2 id="modalTitle"></h2>
+        <button class="modal__close" type="button" data-modal-close aria-label="Close"><span data-icon="x"></span></button>
+      </div>
+      <div class="modal__body" id="modalBody"></div>
+    </div>
+  </div>
+
+    <script src="js/config.js" defer></script>
+  <script src="js/i18n-en.js" defer></script>
+  <script src="js/i18n-mr.js" defer></script>
+  <script src="js/i18n-hi.js" defer></script>
+  <script src="js/app.js" defer></script>
+</body>
+</html>
