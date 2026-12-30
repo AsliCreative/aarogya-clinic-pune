@@ -6,7 +6,7 @@ clinics, individual doctors, hospitals and diagnostic centres in Maharashtra, In
 Built with **HTML5 + CSS3 + Vanilla JavaScript (ES6+)** — no frameworks, no build step.
 Trilingual throughout: **English (default) · मराठी (Marathi) · हिन्दी (Hindi)**.
 
-**Live demo:** https://aarogya-clinic-demo.vercel.app
+**Live demo:** https://aarogya-clinic-demo-theta.vercel.app
 
 All details are filled in — clinic name, address, phone/WhatsApp, doctors,
 rates, bill and FAQs — so the site looks complete out of the box. These are

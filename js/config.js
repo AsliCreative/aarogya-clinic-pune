@@ -57,16 +57,16 @@ const CLINIC_CONFIG = {
 
   /* ---------- About gallery ---------- */
   gallery: [
-    { src: "https://aarogya-clinic-demo.vercel.app/assets/clinic-interior.webp", alt: "Modern consultation and treatment room", caption: { mr: "सल्ला व उपचार कक्ष", hi: "परामर्श व उपचार कक्ष", en: "Consultation & treatment room" } },
-    { src: "https://aarogya-clinic-demo.vercel.app/assets/gallery-reception.webp", alt: "Clinic reception and waiting area", caption: { mr: "स्वागत व प्रतीक्षा क्षेत्र", hi: "स्वागत व प्रतीक्षा क्षेत्र", en: "Reception & waiting area" } },
-    { src: "https://aarogya-clinic-demo.vercel.app/assets/gallery-care.webp", alt: "Doctor reviewing patient records on a laptop", caption: { mr: "रुग्ण नोंदींची काळजीपूर्वक तपासणी", hi: "मरीज़ रिकॉर्ड की सावधानीपूर्वक जाँच", en: "Careful review of patient records" } }
+    { src: "https://aarogya-clinic-demo-theta.vercel.app/assets/clinic-interior.webp", alt: "Modern consultation and treatment room", caption: { mr: "सल्ला व उपचार कक्ष", hi: "परामर्श व उपचार कक्ष", en: "Consultation & treatment room" } },
+    { src: "https://aarogya-clinic-demo-theta.vercel.app/assets/gallery-reception.webp", alt: "Clinic reception and waiting area", caption: { mr: "स्वागत व प्रतीक्षा क्षेत्र", hi: "स्वागत व प्रतीक्षा क्षेत्र", en: "Reception & waiting area" } },
+    { src: "https://aarogya-clinic-demo-theta.vercel.app/assets/gallery-care.webp", alt: "Doctor reviewing patient records on a laptop", caption: { mr: "रुग्ण नोंदींची काळजीपूर्वक तपासणी", hi: "मरीज़ रिकॉर्ड की सावधानीपूर्वक जाँच", en: "Careful review of patient records" } }
   ],
 
   /* ---------- Doctors ---------- */
   doctors: [
     {
       name: "Dr. Ananya Sharma",
-      photo: "https://aarogya-clinic-demo.vercel.app/assets/doctor-1.webp",
+      photo: "https://aarogya-clinic-demo-theta.vercel.app/assets/doctor-1.webp",
       photoAlt: "Portrait of Dr. Ananya Sharma",
       title: { mr: "सल्लागार चिकित्सक", hi: "सलाहकार चिकित्सक", en: "Consultant Physician" },
       qualifications: "MBBS, MD (Internal Medicine)",
@@ -78,7 +78,7 @@ const CLINIC_CONFIG = {
     },
     {
       name: "Dr. Rohit Patil",
-      photo: "https://aarogya-clinic-demo.vercel.app/assets/doctor-2.webp",
+      photo: "https://aarogya-clinic-demo-theta.vercel.app/assets/doctor-2.webp",
       photoAlt: "Portrait of Dr. Rohit Patil",
       title: { mr: "सामान्य चिकित्सक", hi: "सामान्य चिकित्सक", en: "General Physician" },
       qualifications: "MBBS, DNB (Family Medicine)",
