@@ -1,3 +1,4 @@
+
 /* ============================================================
    Application logic — everything below renders from
    CLINIC_CONFIG + I18N. No clinic data is hardcoded here.
@@ -106,7 +107,8 @@
 
   function renderGallery() {
     $("#gallery").innerHTML = cfg.gallery.map((g) =>
-      '<figure><img src="' + esc(g.src) + '" alt="' + esc(g.alt) + '" loading="lazy" width="1000" height="675">' +
+      '<figure data-lightbox tabindex="0" role="button" aria-label="' + esc(tr(g.caption)) + '" data-caption="' + esc(tr(g.caption)) + '">' +
+      '<img src="' + esc(g.src) + '" alt="' + esc(g.alt) + '" loading="lazy" width="1000" height="750">' +
       "<figcaption>" + esc(tr(g.caption)) + "</figcaption></figure>"
     ).join("");
   }
@@ -445,6 +447,80 @@
     applyLanguage();
   }
 
+
+  /* ---------- Photo lightbox (tap any photo to preview) ---------- */
+  function initLightbox() {
+    if (document.getElementById("lightbox")) return;
+    const box = document.createElement("div");
+    box.className = "lightbox"; box.id = "lightbox";
+    box.setAttribute("role", "dialog"); box.setAttribute("aria-modal", "true"); box.setAttribute("aria-label", "Photo preview");
+    box.innerHTML =
+      '<button type="button" class="lightbox__btn lightbox__close" aria-label="Close photo preview">' + icon("x") + "</button>" +
+      '<button type="button" class="lightbox__btn lightbox__prev" aria-label="Previous photo">' + icon("chevron-left") + "</button>" +
+      '<img alt="">' +
+      '<button type="button" class="lightbox__btn lightbox__next" aria-label="Next photo">' + icon("chevron-right") + "</button>" +
+      '<p class="lightbox__caption"></p><p class="lightbox__count"></p>';
+    document.body.appendChild(box);
+    const img = box.querySelector("img");
+    const cap = box.querySelector(".lightbox__caption");
+    const count = box.querySelector(".lightbox__count");
+    let items = [], idx = 0, lastFocus = null;
+
+    function collect() {
+      items = $$("[data-lightbox]").map((el) => {
+        const im = el.tagName === "IMG" ? el : el.querySelector("img");
+        return { el, src: im ? im.getAttribute("src") : "", caption: el.getAttribute("data-caption") || (im ? im.alt : "") };
+      }).filter((i) => i.src);
+    }
+    function show(i) {
+      idx = (i + items.length) % items.length;
+      img.src = items[idx].src; img.alt = items[idx].caption;
+      cap.textContent = items[idx].caption;
+      count.textContent = (idx + 1) + " / " + items.length;
+    }
+    function open(el) {
+      collect();
+      const start = items.findIndex((i) => i.el === el);
+      lastFocus = document.activeElement;
+      show(start >= 0 ? start : 0);
+      box.classList.add("is-open");
+      document.body.classList.add("lightbox-open");
+      box.querySelector(".lightbox__close").focus();
+    }
+    function close() {
+      box.classList.remove("is-open");
+      document.body.classList.remove("lightbox-open");
+      if (lastFocus && lastFocus.focus) lastFocus.focus();
+    }
+    document.addEventListener("click", (e) => {
+      const el = e.target.closest("[data-lightbox]");
+      if (el) { open(el); }
+    });
+    document.addEventListener("keydown", (e) => {
+      if (!box.classList.contains("is-open")) {
+        if ((e.key === "Enter" || e.key === " ") && document.activeElement && document.activeElement.hasAttribute && document.activeElement.hasAttribute("data-lightbox")) {
+          e.preventDefault(); open(document.activeElement);
+        }
+        return;
+      }
+      if (e.key === "Escape") close();
+      if (e.key === "ArrowLeft") show(idx - 1);
+      if (e.key === "ArrowRight") show(idx + 1);
+    });
+    box.querySelector(".lightbox__close").addEventListener("click", close);
+    box.querySelector(".lightbox__prev").addEventListener("click", (e) => { e.stopPropagation(); show(idx - 1); });
+    box.querySelector(".lightbox__next").addEventListener("click", (e) => { e.stopPropagation(); show(idx + 1); });
+    box.addEventListener("click", (e) => { if (e.target === box) close(); });
+    let touchX = null;
+    box.addEventListener("touchstart", (e) => { touchX = e.changedTouches[0].clientX; }, { passive: true });
+    box.addEventListener("touchend", (e) => {
+      if (touchX === null) return;
+      const dx = e.changedTouches[0].clientX - touchX;
+      if (Math.abs(dx) > 45) show(idx + (dx < 0 ? 1 : -1));
+      touchX = null;
+    }, { passive: true });
+  }
+
   /* ---------- Header / navigation ---------- */
   function initNav() {
     const header = $("#siteHeader");
@@ -560,6 +636,7 @@
     $("#printBillBtn").addEventListener("click", () => printSection("print-bill"));
     initSplash();
     initBottomNav();
+    initLightbox();
     initNav();
     initForm();
     initModal();

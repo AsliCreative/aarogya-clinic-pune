@@ -18,7 +18,7 @@ const CLINIC_CONFIG = {
   /* ---------- Clinic identity & contact ---------- */
   clinicName: "Aarogya Clinic",
   tagline: "Quality Healthcare, With Transparency.",
-  logo: "assets/logo.svg",
+  logo: "https://aarogya-clinic-demo-theta.vercel.app/assets/logo.svg",
   specialty: "General & Family Medicine",
   specialtyLocal: { mr: "सामान्य व कौटुंबिक औषधोपचार", hi: "सामान्य व पारिवारिक चिकित्सा", en: "General & Family Medicine" },
   cityShort: "Baner, Pune",
@@ -59,7 +59,8 @@ const CLINIC_CONFIG = {
   gallery: [
     { src: "https://aarogya-clinic-demo-theta.vercel.app/assets/clinic-interior.webp", alt: "Modern consultation and treatment room", caption: { mr: "सल्ला व उपचार कक्ष", hi: "परामर्श व उपचार कक्ष", en: "Consultation & treatment room" } },
     { src: "https://aarogya-clinic-demo-theta.vercel.app/assets/gallery-reception.webp", alt: "Clinic reception and waiting area", caption: { mr: "स्वागत व प्रतीक्षा क्षेत्र", hi: "स्वागत व प्रतीक्षा क्षेत्र", en: "Reception & waiting area" } },
-    { src: "https://aarogya-clinic-demo-theta.vercel.app/assets/gallery-care.webp", alt: "Doctor reviewing patient records on a laptop", caption: { mr: "रुग्ण नोंदींची काळजीपूर्वक तपासणी", hi: "मरीज़ रिकॉर्ड की सावधानीपूर्वक जाँच", en: "Careful review of patient records" } }
+    { src: "https://aarogya-clinic-demo-theta.vercel.app/assets/gallery-care.webp", alt: "Doctor reviewing patient records on a laptop", caption: { mr: "रुग्ण नोंदींची काळजीपूर्वक तपासणी", hi: "मरीज़ रिकॉर्ड की सावधानीपूर्वक जाँच", en: "Careful review of patient records" } },
+    { src: "https://aarogya-clinic-demo-theta.vercel.app/assets/gallery-consultation.webp", alt: "Doctor speaking with a patient inside the clinic", caption: { mr: "डॉक्टरांचा सल्ला", hi: "डॉक्टर का परामर्श", en: "Doctor consultation" } }
   ],
 
   /* ---------- Doctors ---------- */
@@ -241,6 +242,8 @@ const ICONS = {
  "badge-check": "<path d=\"M3.85 8.62a4 4 0 0 1 4.78-4.77 4 4 0 0 1 6.74 0 4 4 0 0 1 4.78 4.78 4 4 0 0 1 0 6.74 4 4 0 0 1-4.77 4.78 4 4 0 0 1-6.75 0 4 4 0 0 1-4.78-4.77 4 4 0 0 1 0-6.76\" /> <path d=\"m16 9-5.5 5.5L8 12\" />",
  "calendar": "<path d=\"M8 2v3\" /> <path d=\"M16 2v3\" /> <rect x=\"3\" y=\"3\" width=\"18\" height=\"18\" rx=\"2\" /> <path d=\"M3 9h18\" />",
  "check": "<path d=\"M20 6 9 17l-5-5\" />",
+ "chevron-left": "<path d=\"m15 18-6-6 6-6\" />",
+ "chevron-right": "<path d=\"m9 18 6-6-6-6\" />",
  "chevron-down": "<path d=\"m6 9 6 6 6-6\" />",
  "clipboard-list": "<rect width=\"8\" height=\"4\" x=\"8\" y=\"2\" rx=\"1\" ry=\"1\" /> <path d=\"M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2\" /> <path d=\"M12 11h4\" /> <path d=\"M12 16h4\" /> <path d=\"M8 11h.01\" /> <path d=\"M8 16h.01\" />",
  "clock": "<circle cx=\"12\" cy=\"12\" r=\"10\" /> <path d=\"M12 6v6l4 2\" />",
